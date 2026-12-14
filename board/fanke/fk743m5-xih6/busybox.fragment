@@ -1,0 +1,5 @@
+CONFIG_SHOW_USAGE=y
+# Keep init diagnostics on the serial console without a syslog daemon.
+# CONFIG_FEATURE_INIT_SYSLOG is not set
+CONFIG_HEXDUMP=y
+CONFIG_DEVMEM=y
