@@ -1,5 +1,17 @@
 CONFIG_SHOW_USAGE=y
 # Keep init diagnostics on the serial console without a syslog daemon.
 # CONFIG_FEATURE_INIT_SYSLOG is not set
-CONFIG_HEXDUMP=y
-CONFIG_DEVMEM=y
+# CONFIG_HEXDUMP is not set
+# CONFIG_DEVMEM is not set
+CONFIG_RESIZE=y
+# CONFIG_WGET is not set
+# CONFIG_TELNET is not set
+# CONFIG_NC is not set
+# CONFIG_IP is not set
+# CONFIG_IFCONFIG is not set
+# CONFIG_IFUP is not set
+# CONFIG_IFDOWN is not set
+# CONFIG_NETSTAT is not set
+# CONFIG_ROUTE is not set
+# CONFIG_PING is not set
+# CONFIG_UDHCPC is not set
